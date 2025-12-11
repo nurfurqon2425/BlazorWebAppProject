@@ -1,0 +1,56 @@
+﻿@* <div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">BlazorWebAppProject</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <nav class="flex-column">
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
+                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Home
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="counter">
+                <span class="bi bi-plus-square-fill-nav-menu" aria-hidden="true"></span> Counter
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="weather">
+                <span class="bi bi-list-nested-nav-menu" aria-hidden="true"></span> Weather
+            </NavLink>
+        </div>
+    </nav>
+</div> *@
+
+@* <MudContainer Class="justify-content-center">
+    
+</MudContainer> *@
+
+<MudPaper Class="pa-3" Style="background-color:cornflowerblue" Height="5rem" Square="true">
+    <MudText Style="font-size:xx-large; color: white" Align="Align.Center" >        
+        Title
+    </MudText>
+</MudPaper>
+<MudPaper Class="pa-3"  Square="true">
+    <MudStack Row="true" Class="w-100 pe-5 ps-5" Justify="Justify.Center">
+        <MudText>
+            <a href="">
+                Home
+            </a>            
+        </MudText>
+        <MudText>
+            <a href="weather">Product</a>            
+        </MudText>
+        <MudText>Contact</MudText>
+        <MudText>About</MudText>
+    </MudStack>
+</MudPaper>
+
+
+

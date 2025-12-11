@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E69ABD9C-E931-4A9F-A35D-D7DEB11DAB27}|BlazorWebAppProject\\BlazorWebAppProject.Client\\BlazorWebAppProject.Client.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E69ABD9C-E931-4A9F-A35D-D7DEB11DAB27}|BlazorWebAppProject\\BlazorWebAppProject.Client\\BlazorWebAppProject.Client.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E69ABD9C-E931-4A9F-A35D-D7DEB11DAB27}|BlazorWebAppProject\\BlazorWebAppProject.Client\\BlazorWebAppProject.Client.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E69ABD9C-E931-4A9F-A35D-D7DEB11DAB27}|BlazorWebAppProject\\BlazorWebAppProject.Client\\BlazorWebAppProject.Client.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CBBC572E-5D57-4298-8652-4B0E53D53AC3}|BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E69ABD9C-E931-4A9F-A35D-D7DEB11DAB27}|BlazorWebAppProject\\BlazorWebAppProject.Client\\BlazorWebAppProject.Client.csproj|c:\\users\\furqon\\source\\repos\\blazorwebappproject\\blazorwebappproject\\blazorwebappproject.client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E69ABD9C-E931-4A9F-A35D-D7DEB11DAB27}|BlazorWebAppProject\\BlazorWebAppProject.Client\\BlazorWebAppProject.Client.csproj|solutionrelative:blazorwebappproject\\blazorwebappproject.client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T05:42:44.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T05:40:25.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Program.cs",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:38:51.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.Client\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.Client\\Program.cs",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:38:48.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\App.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\App.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T05:38:40.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\_Imports.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T05:38:35.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T04:06:45.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T04:06:42.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Error.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Error.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject\\Components\\Pages\\Error.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T04:06:26.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.Client\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject.Client\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.Client\\Pages\\Counter.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject.Client\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T04:06:14.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorWebAppProject\\BlazorWebAppProject.Client\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Furqon\\source\\repos\\BlazorWebAppProject\\BlazorWebAppProject\\BlazorWebAppProject.Client\\_Imports.razor",
+              "RelativeToolTip": "BlazorWebAppProject\\BlazorWebAppProject.Client\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T04:06:11.37Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
